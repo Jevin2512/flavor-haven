@@ -35,7 +35,7 @@ const Reservations = () => {
 
   // Restaurant contact data (reuse from Location for consistency)
   const contactInfo = {
-    phone: '(555) 123-4567',
+    phone: '+91-9708945321',
     email: 'reservations@flavorhaven.com',
     hours: 'Available: Mon-Sun, 9 AM - 11 PM'
   };
