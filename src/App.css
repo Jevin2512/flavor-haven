@@ -499,4 +499,213 @@ footer {
     border-right: 4px solid transparent; /* Hide cursor after typing */
   }
 }
+/* Reservations Section - Black Theme */
+.reservations {
+  padding: 80px 0;
+  background: #1e1e1e; /* Dark gray bg */
+  color: #e0e0e0;
+  animation: fadeIn 1s ease-in;
+}
+.reservations h2 {
+  text-align: center;
+  font-size: 3.5rem; /* Matches dynamic titles */
+  margin-bottom: 2rem;
+  color: #fff;
+  animation: slideUpGlow 1.5s ease-out; /* Dynamic slide + glow */
+}
+.reservations-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Side-by-side */
+  gap: 2rem;
+  align-items: start;
+}
+.booking-form {
+  background: #2a2a2a; /* Dark card */
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.booking-form h3 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #008080; /* Teal accent */
+  border-bottom: 2px solid #cc0000; /* Red underline */
+  padding-bottom: 0.5rem;
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  background: #3a3a3a;
+  border: 1px solid #555;
+  border-radius: 5px;
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #ffd700; /* Gold focus */
+  box-shadow: 0 0 5px rgba(255, 215, 0, 0.3);
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* Party size, date, time side-by-side */
+  gap: 1rem;
+}
+.submit-btn {
+  width: 100%;
+  padding: 1rem;
+  background: #cc0000; /* Red button */
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+.submit-btn:hover {
+  background: #990000;
+  transform: translateY(-2px);
+}
+.submit-message {
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background: #008080; /* Teal success bg */
+  color: #fff;
+  border-radius: 5px;
+  text-align: center;
+}
+/* Reservations Section - Enhanced Integrations Layout */
+.integrations {
+  background: #2a2a2a;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.integrations h3 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #008080;
+  border-bottom: 2px solid #cc0000;
+  padding-bottom: 0.5rem;
+}
+.integration-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Side-by-side: Left (OpenTable), Right (Google) */
+  gap: 1rem; /* Space between them */
+  margin-bottom: 2rem;
+  align-items: start; /* Align tops for even look */
+}
+.opentable-widget,
+.google-res {
+  padding: 1rem;
+  background: #3a3a3a; /* Subtle inner card bg */
+  border-radius: 5px;
+  text-align: center; /* Center content within each */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Hover lift */
+}
+.opentable-widget:hover,
+.google-res:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.2); /* Gold glow on hover */
+}
+.opentable-widget p {
+  margin-bottom: 0.5rem;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+.opentable-widget iframe {
+  width: 100%;
+  height: 250px; /* Fixed height for consistency; adjust if needed */
+  border-radius: 5px;
+  border: none;
+}
+.opentable-widget a {
+  color: #ffd700; /* Gold link */
+  text-decoration: none;
+}
+.opentable-widget a:hover {
+  color: #fff;
+}
+.google-res p {
+  margin-bottom: 0.5rem;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+.google-btn {
+  display: inline-block;
+  padding: 1rem 1.5rem; /* Slightly larger for balance with iframe */
+  background: #4285f4; /* Google blue */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+  width: 100%; /* Full width of its container */
+  box-sizing: border-box;
+}
+.google-btn:hover {
+  background: #3367d6;
+  transform: translateY(-2px);
+}
+.google-res em {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+.phone-contact {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #555; /* Subtle separator */
+}
+.phone-contact h4 {
+  font-size: 1.4rem;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+.phone-contact p {
+  margin-bottom: 0.5rem;
+  color: #ccc;
+}
+.phone-contact a {
+  color: #f0e033; /* Gold links */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.phone-contact a:hover {
+  color: #fff;
+}
+
+/* Responsive - Stack on Mobile */
+@media (max-width: 768px) {
+  .integration-buttons {
+    grid-template-columns: 1fr; /* Stack vertically on small screens */
+    gap: 1rem;
+  }
+  .opentable-widget iframe {
+    height: 200px; /* Smaller iframe on mobile */
+  }
+  .google-btn {
+    padding: 0.8rem 1rem; /* Compact button */
+  }
+  .reservations-content {
+    grid-template-columns: 1fr; /* Existing: Form and integrations stack */
+  }
+  .form-row {
+    grid-template-columns: 1fr; /* Existing: Inputs stack */
+  }
+  .reservations h2 {
+    font-size: 2.5rem;
+  }
+}
+
+
+
 
